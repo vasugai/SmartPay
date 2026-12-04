@@ -1,0 +1,72 @@
+{
+  "model": "po-grn-logistic-v1",
+  "data_sha256": "2a40f08f1bff3faa601eb9f4b4a6ba0419003dd291cfd6e00b97fbfa4b475162",
+  "split": {
+    "train": 720,
+    "validation": 240,
+    "test": 240
+  },
+  "threshold": 0.9,
+  "holdout_model": {
+    "count": 240,
+    "positives": 68,
+    "precision": 0.88,
+    "recall": 0.6471,
+    "tn": 166,
+    "fp": 6,
+    "fn": 24,
+    "tp": 44
+  },
+  "holdout_policy": {
+    "count": 240,
+    "positives": 68,
+    "precision": 0.831,
+    "recall": 0.8676,
+    "tn": 160,
+    "fp": 12,
+    "fn": 9,
+    "tp": 59
+  },
+  "holdout_workflow": {
+    "count": 240,
+    "positives": 68,
+    "precision": 0.831,
+    "recall": 0.8676,
+    "tn": 160,
+    "fp": 12,
+    "fn": 9,
+    "tp": 59
+  },
+  "model_by_channel": {
+    "edi": {
+      "count": 78,
+      "positives": 27,
+      "precision": 0.75,
+      "recall": 0.5556,
+      "tn": 46,
+      "fp": 5,
+      "fn": 12,
+      "tp": 15
+    },
+    "email": {
+      "count": 79,
+      "positives": 22,
+      "precision": 0.9412,
+      "recall": 0.7273,
+      "tn": 56,
+      "fp": 1,
+      "fn": 6,
+      "tp": 16
+    },
+    "pdf": {
+      "count": 83,
+      "positives": 19,
+      "precision": 1.0,
+      "recall": 0.6842,
+      "tn": 64,
+      "fp": 0,
+      "fn": 6,
+      "tp": 13
+    }
+  }
+}

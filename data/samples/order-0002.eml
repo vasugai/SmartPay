@@ -1,0 +1,15 @@
+From: buyer@example.invalid
+To: sales@example.invalid
+Subject: Purchase order PO-0002
+Content-Type: text/plain; charset=UTF-8
+
+Document: Purchase Order
+Entity: ACME-DE
+Vendor ID: V-001
+PO ID: PO-0002
+Line: 1
+SKU: PART-10
+Currency: EUR
+Qty: 76
+Unit Price: 61.08
+ERP: SAP

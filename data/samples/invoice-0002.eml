@@ -1,0 +1,16 @@
+From: billing@example.invalid
+To: ap@example.invalid
+Subject: Invoice INV-0002
+Content-Type: text/plain; charset=UTF-8
+
+Document: Invoice
+Invoice ID: INV-0002
+Entity: ACME-DE
+Vendor ID: V-001
+PO ID: PO-0002
+Line: 1
+SKU: PART-10
+Currency: EUR
+Qty: 76
+Amount: 4642.08
+Market: DE
